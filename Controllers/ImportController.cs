@@ -1,5 +1,5 @@
 using System.Runtime.Versioning;
-using backendVFinale.DTOs.Import;
+using backendVFinale.DTOs;
 using backendVFinale.Mappers;
 using backendVFinale.Repositories.Interfaces;
 using backendVFinale.Services;

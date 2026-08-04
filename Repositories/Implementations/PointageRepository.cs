@@ -1,6 +1,6 @@
 using System.Data;
 using backendVFinale.Config;
-using backendVFinale.DTOs.Diagnostic;
+using backendVFinale.DTOs;
 using backendVFinale.Models.Pointage;
 using backendVFinale.Repositories.Interfaces;
 using Microsoft.Data.SqlClient;

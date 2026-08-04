@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.Credential;
+using backendVFinale.DTOs;
 using backendVFinale.Models;
 
 namespace backendVFinale.Mappers;

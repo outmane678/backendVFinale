@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "cV0opLxVnLQ=",
+  "dgSpecHash": "US9KJoifVM0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj",
+  "projectFilePath": "c:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\o.elkairi\\.nuget\\packages\\azure.core\\1.35.0\\azure.core.1.35.0.nupkg.sha512",
     "C:\\Users\\o.elkairi\\.nuget\\packages\\azure.identity\\1.10.3\\azure.identity.1.10.3.nupkg.sha512",

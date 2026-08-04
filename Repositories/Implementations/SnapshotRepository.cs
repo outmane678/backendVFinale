@@ -1,7 +1,6 @@
 using System.Data;
 using backendVFinale.Config;
-using backendVFinale.DTOs.Merged;
-using backendVFinale.DTOs.Snapshot;
+using backendVFinale.DTOs;
 using backendVFinale.Models.Pointage;
 using backendVFinale.Repositories.Interfaces;
 using Microsoft.Data.SqlClient;
@@ -564,7 +563,7 @@ public class SnapshotRepository(GmdOptions opts, ILogger<SnapshotRepository> log
 
     private static async Task ExecAsync(SqlConnection conn, string sql)
     {
-        using var cmd = new SqlCommand(sql, conn) { CommandTimeout = 60 };
+        using var cmd = new SqlCommand(sql, conn);
         await cmd.ExecuteNonQueryAsync();
     }
 

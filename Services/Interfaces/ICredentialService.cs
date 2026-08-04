@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.Credential;
+using backendVFinale.DTOs;
 
 namespace backendVFinale.Services.Interfaces;
 

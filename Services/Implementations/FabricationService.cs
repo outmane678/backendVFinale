@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.Fabrication;
+using backendVFinale.DTOs;
 using backendVFinale.Mappers;
 using backendVFinale.Models;
 using backendVFinale.Repositories.Interfaces;

@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.Diagnostic;
+using backendVFinale.DTOs;
 using backendVFinale.Models.Pointage;
 
 namespace backendVFinale.Repositories.Interfaces;

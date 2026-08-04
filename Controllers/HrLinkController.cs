@@ -1,3 +1,4 @@
+using backendVFinale.DTOs;
 using backendVFinale.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
@@ -12,7 +13,7 @@ public class HrLinkController(IHrLinkService hrLinkService) : ControllerBase
     public async Task<IActionResult> GetProfilesMinimal()
     {
         var profiles = await hrLinkService.GetProfilesMinimalAsync();
-        return Ok(profiles ?? new List<DTOs.HrLink.ShortProfileResponseDto>());
+        return Ok(profiles ?? new List<ShortProfileResponseDto>());
     }
 
     /// <summary>Get full profile details for a specific employee by User ID.</summary>
@@ -31,6 +32,6 @@ public class HrLinkController(IHrLinkService hrLinkService) : ControllerBase
     public async Task<IActionResult> GetSites()
     {
         var sites = await hrLinkService.GetSitesAsync();
-        return Ok(sites ?? new List<DTOs.HrLink.SiteDto>());
+        return Ok(sites ?? new List<SiteDto>());
     }
 }

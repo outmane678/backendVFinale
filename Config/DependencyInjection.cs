@@ -29,6 +29,7 @@ public static class DependencyInjection
         services.AddScoped<IImportLogRepository, ImportLogRepository>();
         services.AddScoped<ISourceRepository, SourceRepository>();
         services.AddScoped<ICredentialRepository, CredentialRepository>();
+        services.AddScoped<IDataDictionaryRepository, DataDictionaryRepository>();
 
         // ── Options partagées (connection strings Production + Pointage) ──
         bool useTest = config.GetValue<bool>("ImportScheduler:UseTestDb");
@@ -59,6 +60,7 @@ public static class DependencyInjection
         services.AddScoped<IImportLogService, ImportLogService>();
         services.AddScoped<ISourceService, SourceService>();
         services.AddScoped<ICredentialService, CredentialService>();
+        services.AddScoped<IDataDictionaryService, DataDictionaryService>();
 
         // ── Import pipeline (OleDb Access — Windows uniquement) ─────────────
         services.AddWindowsImportServices();

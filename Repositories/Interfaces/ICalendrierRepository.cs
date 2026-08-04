@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.Calendrier;
+using backendVFinale.DTOs;
 using backendVFinale.Models;
 
 namespace backendVFinale.Repositories.Interfaces;

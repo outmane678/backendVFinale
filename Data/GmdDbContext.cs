@@ -20,6 +20,7 @@ public class GmdDbContext : DbContext
     public DbSet<ImportLog> ImportLogs => Set<ImportLog>();
     public DbSet<Source> Sources => Set<Source>();
     public DbSet<Credential> Credentials => Set<Credential>();
+    public DbSet<DataDictionary> DataDictionaries => Set<DataDictionary>();
 
     protected override void OnModelCreating(ModelBuilder mb)
     {
@@ -48,7 +49,11 @@ public class GmdDbContext : DbContext
         {
             e.ToTable("DIM_CALENDRIER");
             e.HasKey(x => x.DateCalendrier);
-            e.Property(x => x.DateCalendrier).HasColumnName("Date_Calendrier");
+            e.Property(x => x.DateCalendrier)
+                .HasColumnName("Date_Calendrier")
+                .HasConversion(
+                    v => v.ToDateTime(TimeOnly.MinValue),
+                    v => DateOnly.FromDateTime(v));
             e.Property(x => x.JourSemaine).HasColumnName("Jour_Semaine").HasMaxLength(15);
             e.Property(x => x.Trimestre).HasMaxLength(7);
             e.Property(x => x.Annee).HasMaxLength(6);
@@ -129,7 +134,11 @@ public class GmdDbContext : DbContext
             e.Property(x => x.FabricationId).HasColumnName("Fabrication_ID");
             e.Property(x => x.SecteurCode).HasColumnName("Secteur_Code").HasMaxLength(10);
             e.Property(x => x.IdOfSource).HasColumnName("ID_OF_Source");
-            e.Property(x => x.DateCpt).HasColumnName("Date_Cpt");
+            e.Property(x => x.DateCpt)
+                .HasColumnName("Date_Cpt")
+                .HasConversion(
+                    v => v.ToDateTime(TimeOnly.MinValue),
+                    v => DateOnly.FromDateTime(v));
             e.Property(x => x.NumOf).HasColumnName("Num_OF").HasMaxLength(255);
             e.Property(x => x.HeureDebut).HasColumnName("Heure_Debut");
             e.Property(x => x.Periode).HasMaxLength(255);
@@ -265,6 +274,24 @@ public class GmdDbContext : DbContext
             e.Property(x => x.SourceId).HasColumnName("source_id");
             e.Property(x => x.Type).HasColumnName("type").HasMaxLength(100);
             e.HasOne(x => x.Source).WithMany(s => s.Credentials).HasForeignKey(x => x.SourceId).OnDelete(DeleteBehavior.Cascade);
+        });
+
+        // DATA_DICTIONARY
+        mb.Entity<DataDictionary>(e =>
+        {
+            e.ToTable("DataDictionary");
+            e.HasKey(x => x.DataDictionaryID);
+            e.Property(x => x.DataDictionaryID).HasColumnName("DataDictionaryID");
+            e.Property(x => x.EntryDate).HasColumnName("EntryDate");
+            e.Property(x => x.EntryBy).HasColumnName("EntryBy").HasMaxLength(100);
+            e.Property(x => x.PlantCode).HasColumnName("PlantCode").HasMaxLength(50).IsRequired();
+            e.Property(x => x.Purpose).HasColumnName("Purpose").HasMaxLength(100).IsRequired();
+            e.Property(x => x.SourceSystem).HasColumnName("SourceSystem").HasMaxLength(100).IsRequired();
+            e.Property(x => x.SourceValue).HasColumnName("SourceValue").HasMaxLength(100).IsRequired();
+            e.Property(x => x.DepartmentName).HasColumnName("DepartmentName").HasMaxLength(255).IsRequired();
+            e.Property(x => x.IsActive).HasColumnName("IsActive").HasDefaultValue(true);
+            e.Property(x => x.Notes).HasColumnName("Notes").HasMaxLength(500);
+            e.Property(x => x.UpdatedDate).HasColumnName("UpdatedDate");
         });
     }
 }

@@ -1,5 +1,5 @@
 using System.Text.Json;
-using backendVFinale.DTOs.SavedAnalysis;
+using backendVFinale.DTOs;
 using backendVFinale.Services.Interfaces;
 using Microsoft.Data.SqlClient;
 

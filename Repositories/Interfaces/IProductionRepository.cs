@@ -1,5 +1,4 @@
-using backendVFinale.DTOs.Diagnostic;
-using backendVFinale.DTOs.Merged;
+using backendVFinale.DTOs;
 using backendVFinale.Models.Production;
 
 namespace backendVFinale.Repositories.Interfaces;

@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.Fabrication;
+using backendVFinale.DTOs;
 using backendVFinale.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 

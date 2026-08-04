@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.Credential;
+using backendVFinale.DTOs;
 using backendVFinale.Mappers;
 using backendVFinale.Repositories.Interfaces;
 using backendVFinale.Services.Interfaces;

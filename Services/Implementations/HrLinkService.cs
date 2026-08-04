@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.HrLink;
+using backendVFinale.DTOs;
 using backendVFinale.Services.Interfaces;
 using System.Text.Json;
 

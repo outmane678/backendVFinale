@@ -1,6 +1,5 @@
 using System.Data;
-using backendVFinale.DTOs.Merged;
-using backendVFinale.DTOs.Snapshot;
+using backendVFinale.DTOs;
 using backendVFinale.Models.Pointage;
 
 namespace backendVFinale.Repositories.Interfaces;

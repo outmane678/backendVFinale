@@ -1,5 +1,4 @@
-using backendVFinale.DTOs.Analytics;
-using backendVFinale.DTOs.Merged;
+using backendVFinale.DTOs;
 using backendVFinale.Models.Pointage;
 using backendVFinale.Services.Interfaces;
 

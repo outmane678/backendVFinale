@@ -1,7 +1,6 @@
 using System.Data;
 using backendVFinale.Config;
-using backendVFinale.DTOs.Diagnostic;
-using backendVFinale.DTOs.Merged;
+using backendVFinale.DTOs;
 using backendVFinale.Models.Production;
 using backendVFinale.Repositories.Interfaces;
 using Microsoft.Data.SqlClient;

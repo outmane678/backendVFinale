@@ -1,4 +1,4 @@
-using backendVFinale.DTOs.Import;
+using backendVFinale.DTOs;
 
 namespace backendVFinale.Services.Interfaces;
 

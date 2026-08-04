@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj": {}
+    "c:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj": {}
   },
   "projects": {
-    "C:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj": {
+    "c:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj",
+        "projectUniqueName": "c:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj",
         "projectName": "backendVFinale",
-        "projectPath": "C:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj",
+        "projectPath": "c:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\backendVFinale.csproj",
         "packagesPath": "C:\\Users\\o.elkairi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\obj\\",
+        "outputPath": "c:\\Users\\o.elkairi\\Downloads\\GLOBAL-PORTAL\\backendVFinale\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
